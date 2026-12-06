@@ -1,6 +1,6 @@
-
+#Configuración del producto y requerimientos 
 La configuración de la aplicación se gestiona principalmente a través de archivos '•properties' y variable:
-Archivo "src/main/resources/application.properties'
+##Archivo "src/main/resources/application.properties'
 Contiene la configuración principal del sistema:
 * **Conexión a la base de datos:** URL, usuario y contraseña de MySQL.
 * **Servidor web:** puerto y contexto de la aplicación.
