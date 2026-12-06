@@ -1,4 +1,4 @@
-#Configuración del producto y requerimientos 
+
 La configuración de la aplicación se gestiona principalmente a través de archivos '•properties' y variable:
 ##Archivo "src/main/resources/application.properties'
 Contiene la configuración principal del sistema:
